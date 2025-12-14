@@ -1,0 +1,7704 @@
+{
+  "meta": {
+    "generated_by": "scripts/generate_catalog.py"
+  },
+  "modes": [
+    {
+      "aliases": [
+        "Major"
+      ],
+      "name": "Aeolian",
+      "step_pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "DiatonicMajor",
+        "diatonic",
+        "heptatonic",
+        "mode_6"
+      ]
+    },
+    {
+      "aliases": [
+        "JazzMinor"
+      ],
+      "name": "Altered",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "tags": [
+        "MelodicMinor",
+        "heptatonic",
+        "jazz",
+        "minor_family",
+        "mode_7"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "BebopDominant_mode_1",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "BebopDominant",
+        "bebop",
+        "jazz",
+        "mode_1",
+        "octatonic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "BebopDominant_mode_2",
+      "step_pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "BebopDominant",
+        "bebop",
+        "jazz",
+        "mode_2",
+        "octatonic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "BebopDominant_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "BebopDominant",
+        "bebop",
+        "jazz",
+        "mode_3",
+        "octatonic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "BebopDominant_mode_4",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "BebopDominant",
+        "bebop",
+        "jazz",
+        "mode_4",
+        "octatonic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "BebopDominant_mode_5",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "tags": [
+        "BebopDominant",
+        "bebop",
+        "jazz",
+        "mode_5",
+        "octatonic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "BebopDominant_mode_6",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "BebopDominant",
+        "bebop",
+        "jazz",
+        "mode_6",
+        "octatonic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "BebopDominant_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "BebopDominant",
+        "bebop",
+        "jazz",
+        "mode_7",
+        "octatonic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "BebopDominant_mode_8",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "BebopDominant",
+        "bebop",
+        "jazz",
+        "mode_8",
+        "octatonic"
+      ]
+    },
+    {
+      "aliases": [
+        "Blues"
+      ],
+      "name": "BluesHexatonic_mode_1",
+      "step_pattern": [
+        3,
+        2,
+        1,
+        1,
+        3,
+        2
+      ],
+      "tags": [
+        "BluesHexatonic",
+        "blues",
+        "hexatonic",
+        "mode_1"
+      ]
+    },
+    {
+      "aliases": [
+        "Blues"
+      ],
+      "name": "BluesHexatonic_mode_2",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        3,
+        2,
+        3
+      ],
+      "tags": [
+        "BluesHexatonic",
+        "blues",
+        "hexatonic",
+        "mode_2"
+      ]
+    },
+    {
+      "aliases": [
+        "Blues"
+      ],
+      "name": "BluesHexatonic_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        2,
+        3,
+        2
+      ],
+      "tags": [
+        "BluesHexatonic",
+        "blues",
+        "hexatonic",
+        "mode_3"
+      ]
+    },
+    {
+      "aliases": [
+        "Blues"
+      ],
+      "name": "BluesHexatonic_mode_4",
+      "step_pattern": [
+        1,
+        3,
+        2,
+        3,
+        2,
+        1
+      ],
+      "tags": [
+        "BluesHexatonic",
+        "blues",
+        "hexatonic",
+        "mode_4"
+      ]
+    },
+    {
+      "aliases": [
+        "Blues"
+      ],
+      "name": "BluesHexatonic_mode_5",
+      "step_pattern": [
+        3,
+        2,
+        3,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "BluesHexatonic",
+        "blues",
+        "hexatonic",
+        "mode_5"
+      ]
+    },
+    {
+      "aliases": [
+        "Blues"
+      ],
+      "name": "BluesHexatonic_mode_6",
+      "step_pattern": [
+        2,
+        3,
+        2,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "BluesHexatonic",
+        "blues",
+        "hexatonic",
+        "mode_6"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Chromatic_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "Chromatic",
+        "chromatic",
+        "mode_1"
+      ]
+    },
+    {
+      "aliases": [
+        "Major"
+      ],
+      "name": "Dorian",
+      "step_pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "tags": [
+        "DiatonicMajor",
+        "diatonic",
+        "heptatonic",
+        "mode_2"
+      ]
+    },
+    {
+      "aliases": [
+        "Aeolian_#7"
+      ],
+      "name": "Dorian_#4",
+      "step_pattern": [
+        2,
+        1,
+        3,
+        1,
+        2,
+        1,
+        2
+      ],
+      "tags": [
+        "HarmonicMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_4"
+      ]
+    },
+    {
+      "aliases": [
+        "JazzMinor"
+      ],
+      "name": "Dorian_b2",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "tags": [
+        "MelodicMinor",
+        "heptatonic",
+        "jazz",
+        "minor_family",
+        "mode_2"
+      ]
+    },
+    {
+      "aliases": [
+        "Arabic",
+        "Byzantine",
+        "GypsyMajor"
+      ],
+      "name": "DoubleHarmonicMajor_mode_1",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        2,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "DoubleHarmonicMajor",
+        "heptatonic",
+        "mode_1",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "Arabic",
+        "Byzantine",
+        "GypsyMajor"
+      ],
+      "name": "DoubleHarmonicMajor_mode_2",
+      "step_pattern": [
+        3,
+        1,
+        2,
+        1,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "DoubleHarmonicMajor",
+        "heptatonic",
+        "mode_2",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "Arabic",
+        "Byzantine",
+        "GypsyMajor"
+      ],
+      "name": "DoubleHarmonicMajor_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        3,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "DoubleHarmonicMajor",
+        "heptatonic",
+        "mode_3",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "Arabic",
+        "Byzantine",
+        "GypsyMajor"
+      ],
+      "name": "DoubleHarmonicMajor_mode_4",
+      "step_pattern": [
+        2,
+        1,
+        3,
+        1,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "DoubleHarmonicMajor",
+        "heptatonic",
+        "mode_4",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "Arabic",
+        "Byzantine",
+        "GypsyMajor"
+      ],
+      "name": "DoubleHarmonicMajor_mode_5",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        1,
+        3,
+        1,
+        2
+      ],
+      "tags": [
+        "DoubleHarmonicMajor",
+        "heptatonic",
+        "mode_5",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "Arabic",
+        "Byzantine",
+        "GypsyMajor"
+      ],
+      "name": "DoubleHarmonicMajor_mode_6",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        3,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "DoubleHarmonicMajor",
+        "heptatonic",
+        "mode_6",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "Arabic",
+        "Byzantine",
+        "GypsyMajor"
+      ],
+      "name": "DoubleHarmonicMajor_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        1,
+        2,
+        1,
+        3
+      ],
+      "tags": [
+        "DoubleHarmonicMajor",
+        "heptatonic",
+        "mode_7",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Enigmatic_mode_1",
+      "step_pattern": [
+        1,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "Enigmatic",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Enigmatic_mode_2",
+      "step_pattern": [
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "Enigmatic",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Enigmatic_mode_3",
+      "step_pattern": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "Enigmatic",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Enigmatic_mode_4",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "tags": [
+        "Enigmatic",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Enigmatic_mode_5",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        3,
+        2,
+        2
+      ],
+      "tags": [
+        "Enigmatic",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Enigmatic_mode_6",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        2,
+        2
+      ],
+      "tags": [
+        "Enigmatic",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Enigmatic_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        2,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "Enigmatic",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "HarmonicMajor_mode_1",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "HarmonicMajor",
+        "heptatonic",
+        "major_family",
+        "mode_1"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "HarmonicMajor_mode_2",
+      "step_pattern": [
+        2,
+        1,
+        2,
+        1,
+        3,
+        1,
+        2
+      ],
+      "tags": [
+        "HarmonicMajor",
+        "heptatonic",
+        "major_family",
+        "mode_2"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "HarmonicMajor_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "HarmonicMajor",
+        "heptatonic",
+        "major_family",
+        "mode_3"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "HarmonicMajor_mode_4",
+      "step_pattern": [
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "HarmonicMajor",
+        "heptatonic",
+        "major_family",
+        "mode_4"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "HarmonicMajor_mode_5",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "tags": [
+        "HarmonicMajor",
+        "heptatonic",
+        "major_family",
+        "mode_5"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "HarmonicMajor_mode_6",
+      "step_pattern": [
+        3,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "HarmonicMajor",
+        "heptatonic",
+        "major_family",
+        "mode_6"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "HarmonicMajor_mode_7",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        3
+      ],
+      "tags": [
+        "HarmonicMajor",
+        "heptatonic",
+        "major_family",
+        "mode_7"
+      ]
+    },
+    {
+      "aliases": [
+        "Aeolian_#7"
+      ],
+      "name": "HarmonicMinor",
+      "step_pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "HarmonicMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_1"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Hirajoshi_mode_1",
+      "step_pattern": [
+        2,
+        1,
+        4,
+        1,
+        4
+      ],
+      "tags": [
+        "Hirajoshi",
+        "japanese",
+        "mode_1",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Hirajoshi_mode_2",
+      "step_pattern": [
+        1,
+        4,
+        1,
+        4,
+        2
+      ],
+      "tags": [
+        "Hirajoshi",
+        "japanese",
+        "mode_2",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Hirajoshi_mode_3",
+      "step_pattern": [
+        4,
+        1,
+        4,
+        2,
+        1
+      ],
+      "tags": [
+        "Hirajoshi",
+        "japanese",
+        "mode_3",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Hirajoshi_mode_4",
+      "step_pattern": [
+        1,
+        4,
+        2,
+        1,
+        4
+      ],
+      "tags": [
+        "Hirajoshi",
+        "japanese",
+        "mode_4",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Hirajoshi_mode_5",
+      "step_pattern": [
+        4,
+        2,
+        1,
+        4,
+        1
+      ],
+      "tags": [
+        "Hirajoshi",
+        "japanese",
+        "mode_5",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "GypsyMinor"
+      ],
+      "name": "HungarianMinor_mode_1",
+      "step_pattern": [
+        2,
+        1,
+        3,
+        1,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "HungarianMinor",
+        "heptatonic",
+        "mode_1",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "GypsyMinor"
+      ],
+      "name": "HungarianMinor_mode_2",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        1,
+        3,
+        1,
+        2
+      ],
+      "tags": [
+        "HungarianMinor",
+        "heptatonic",
+        "mode_2",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "GypsyMinor"
+      ],
+      "name": "HungarianMinor_mode_3",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        3,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "HungarianMinor",
+        "heptatonic",
+        "mode_3",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "GypsyMinor"
+      ],
+      "name": "HungarianMinor_mode_4",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        1,
+        2,
+        1,
+        3
+      ],
+      "tags": [
+        "HungarianMinor",
+        "heptatonic",
+        "mode_4",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "GypsyMinor"
+      ],
+      "name": "HungarianMinor_mode_5",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        2,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "HungarianMinor",
+        "heptatonic",
+        "mode_5",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "GypsyMinor"
+      ],
+      "name": "HungarianMinor_mode_6",
+      "step_pattern": [
+        3,
+        1,
+        2,
+        1,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "HungarianMinor",
+        "heptatonic",
+        "mode_6",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "GypsyMinor"
+      ],
+      "name": "HungarianMinor_mode_7",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        3,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "HungarianMinor",
+        "heptatonic",
+        "mode_7",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "InSen_mode_1",
+      "step_pattern": [
+        1,
+        4,
+        2,
+        3,
+        2
+      ],
+      "tags": [
+        "InSen",
+        "japanese",
+        "mode_1",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "InSen_mode_2",
+      "step_pattern": [
+        4,
+        2,
+        3,
+        2,
+        1
+      ],
+      "tags": [
+        "InSen",
+        "japanese",
+        "mode_2",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "InSen_mode_3",
+      "step_pattern": [
+        2,
+        3,
+        2,
+        1,
+        4
+      ],
+      "tags": [
+        "InSen",
+        "japanese",
+        "mode_3",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "InSen_mode_4",
+      "step_pattern": [
+        3,
+        2,
+        1,
+        4,
+        2
+      ],
+      "tags": [
+        "InSen",
+        "japanese",
+        "mode_4",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "InSen_mode_5",
+      "step_pattern": [
+        2,
+        1,
+        4,
+        2,
+        3
+      ],
+      "tags": [
+        "InSen",
+        "japanese",
+        "mode_5",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "Major"
+      ],
+      "name": "Ionian",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "DiatonicMajor",
+        "diatonic",
+        "heptatonic",
+        "mode_1"
+      ]
+    },
+    {
+      "aliases": [
+        "Aeolian_#7"
+      ],
+      "name": "Ionian_#5",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "HarmonicMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_3"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Iwato_mode_1",
+      "step_pattern": [
+        1,
+        4,
+        1,
+        4,
+        2
+      ],
+      "tags": [
+        "Iwato",
+        "japanese",
+        "mode_1",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Iwato_mode_2",
+      "step_pattern": [
+        4,
+        1,
+        4,
+        2,
+        1
+      ],
+      "tags": [
+        "Iwato",
+        "japanese",
+        "mode_2",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Iwato_mode_3",
+      "step_pattern": [
+        1,
+        4,
+        2,
+        1,
+        4
+      ],
+      "tags": [
+        "Iwato",
+        "japanese",
+        "mode_3",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Iwato_mode_4",
+      "step_pattern": [
+        4,
+        2,
+        1,
+        4,
+        1
+      ],
+      "tags": [
+        "Iwato",
+        "japanese",
+        "mode_4",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Iwato_mode_5",
+      "step_pattern": [
+        2,
+        1,
+        4,
+        1,
+        4
+      ],
+      "tags": [
+        "Iwato",
+        "japanese",
+        "mode_5",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Kumoi_mode_1",
+      "step_pattern": [
+        2,
+        1,
+        4,
+        2,
+        3
+      ],
+      "tags": [
+        "Kumoi",
+        "japanese",
+        "mode_1",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Kumoi_mode_2",
+      "step_pattern": [
+        1,
+        4,
+        2,
+        3,
+        2
+      ],
+      "tags": [
+        "Kumoi",
+        "japanese",
+        "mode_2",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Kumoi_mode_3",
+      "step_pattern": [
+        4,
+        2,
+        3,
+        2,
+        1
+      ],
+      "tags": [
+        "Kumoi",
+        "japanese",
+        "mode_3",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Kumoi_mode_4",
+      "step_pattern": [
+        2,
+        3,
+        2,
+        1,
+        4
+      ],
+      "tags": [
+        "Kumoi",
+        "japanese",
+        "mode_4",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Kumoi_mode_5",
+      "step_pattern": [
+        3,
+        2,
+        1,
+        4,
+        2
+      ],
+      "tags": [
+        "Kumoi",
+        "japanese",
+        "mode_5",
+        "pentatonic",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "Major"
+      ],
+      "name": "Locrian",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "tags": [
+        "DiatonicMajor",
+        "diatonic",
+        "heptatonic",
+        "mode_7"
+      ]
+    },
+    {
+      "aliases": [
+        "JazzMinor"
+      ],
+      "name": "Locrian_#2",
+      "step_pattern": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "tags": [
+        "MelodicMinor",
+        "heptatonic",
+        "jazz",
+        "minor_family",
+        "mode_6"
+      ]
+    },
+    {
+      "aliases": [
+        "Aeolian_#7"
+      ],
+      "name": "Locrian_#6",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2
+      ],
+      "tags": [
+        "HarmonicMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_2"
+      ]
+    },
+    {
+      "aliases": [
+        "Major"
+      ],
+      "name": "Lydian",
+      "step_pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "DiatonicMajor",
+        "diatonic",
+        "heptatonic",
+        "mode_4"
+      ]
+    },
+    {
+      "aliases": [
+        "Aeolian_#7"
+      ],
+      "name": "Lydian_#2",
+      "step_pattern": [
+        3,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "HarmonicMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_6"
+      ]
+    },
+    {
+      "aliases": [
+        "JazzMinor"
+      ],
+      "name": "LydianAugmented",
+      "step_pattern": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "MelodicMinor",
+        "heptatonic",
+        "jazz",
+        "minor_family",
+        "mode_3"
+      ]
+    },
+    {
+      "aliases": [
+        "JazzMinor"
+      ],
+      "name": "LydianDominant",
+      "step_pattern": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "tags": [
+        "MelodicMinor",
+        "heptatonic",
+        "jazz",
+        "minor_family",
+        "mode_4"
+      ]
+    },
+    {
+      "aliases": [
+        "PentatonicMajor"
+      ],
+      "name": "MajorPentatonic_mode_1",
+      "step_pattern": [
+        2,
+        2,
+        3,
+        2,
+        3
+      ],
+      "tags": [
+        "MajorPentatonic",
+        "mode_1",
+        "pentatonic"
+      ]
+    },
+    {
+      "aliases": [
+        "PentatonicMajor"
+      ],
+      "name": "MajorPentatonic_mode_2",
+      "step_pattern": [
+        2,
+        3,
+        2,
+        3,
+        2
+      ],
+      "tags": [
+        "MajorPentatonic",
+        "mode_2",
+        "pentatonic"
+      ]
+    },
+    {
+      "aliases": [
+        "PentatonicMajor"
+      ],
+      "name": "MajorPentatonic_mode_3",
+      "step_pattern": [
+        3,
+        2,
+        3,
+        2,
+        2
+      ],
+      "tags": [
+        "MajorPentatonic",
+        "mode_3",
+        "pentatonic"
+      ]
+    },
+    {
+      "aliases": [
+        "PentatonicMajor"
+      ],
+      "name": "MajorPentatonic_mode_4",
+      "step_pattern": [
+        2,
+        3,
+        2,
+        2,
+        3
+      ],
+      "tags": [
+        "MajorPentatonic",
+        "mode_4",
+        "pentatonic"
+      ]
+    },
+    {
+      "aliases": [
+        "PentatonicMajor"
+      ],
+      "name": "MajorPentatonic_mode_5",
+      "step_pattern": [
+        3,
+        2,
+        2,
+        3,
+        2
+      ],
+      "tags": [
+        "MajorPentatonic",
+        "mode_5",
+        "pentatonic"
+      ]
+    },
+    {
+      "aliases": [
+        "JazzMinor"
+      ],
+      "name": "MelodicMinor",
+      "step_pattern": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "MelodicMinor",
+        "heptatonic",
+        "jazz",
+        "minor_family",
+        "mode_1"
+      ]
+    },
+    {
+      "aliases": [
+        "Major"
+      ],
+      "name": "Mixolydian",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "tags": [
+        "DiatonicMajor",
+        "diatonic",
+        "heptatonic",
+        "mode_5"
+      ]
+    },
+    {
+      "aliases": [
+        "JazzMinor"
+      ],
+      "name": "Mixolydian_b6",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "MelodicMinor",
+        "heptatonic",
+        "jazz",
+        "minor_family",
+        "mode_5"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMajor_mode_1",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "NeapolitanMajor",
+        "heptatonic",
+        "major_family",
+        "mode_1"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMajor_mode_2",
+      "step_pattern": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "NeapolitanMajor",
+        "heptatonic",
+        "major_family",
+        "mode_2"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMajor_mode_3",
+      "step_pattern": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "NeapolitanMajor",
+        "heptatonic",
+        "major_family",
+        "mode_3"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMajor_mode_4",
+      "step_pattern": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "NeapolitanMajor",
+        "heptatonic",
+        "major_family",
+        "mode_4"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMajor_mode_5",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "tags": [
+        "NeapolitanMajor",
+        "heptatonic",
+        "major_family",
+        "mode_5"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMajor_mode_6",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "tags": [
+        "NeapolitanMajor",
+        "heptatonic",
+        "major_family",
+        "mode_6"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMajor_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "tags": [
+        "NeapolitanMajor",
+        "heptatonic",
+        "major_family",
+        "mode_7"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMinor_mode_1",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "NeapolitanMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_1"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMinor_mode_2",
+      "step_pattern": [
+        2,
+        2,
+        2,
+        1,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "NeapolitanMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_2"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMinor_mode_3",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        3,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "NeapolitanMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_3"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMinor_mode_4",
+      "step_pattern": [
+        2,
+        1,
+        3,
+        1,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "NeapolitanMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_4"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMinor_mode_5",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "tags": [
+        "NeapolitanMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_5"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMinor_mode_6",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "NeapolitanMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_6"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "NeapolitanMinor_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        3
+      ],
+      "tags": [
+        "NeapolitanMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_7"
+      ]
+    },
+    {
+      "aliases": [
+        "DiminishedScale"
+      ],
+      "name": "Octatonic_WholeHalf_mode_1",
+      "step_pattern": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "Octatonic_WholeHalf",
+        "mode_1",
+        "octatonic",
+        "symmetric"
+      ]
+    },
+    {
+      "aliases": [
+        "DiminishedScale"
+      ],
+      "name": "Octatonic_WholeHalf_mode_2",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "tags": [
+        "Octatonic_WholeHalf",
+        "mode_2",
+        "octatonic",
+        "symmetric"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Persian_mode_1",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        1,
+        2,
+        3,
+        1
+      ],
+      "tags": [
+        "Persian",
+        "heptatonic",
+        "mode_1",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Persian_mode_2",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        2,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "Persian",
+        "heptatonic",
+        "mode_2",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Persian_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        3,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "Persian",
+        "heptatonic",
+        "mode_3",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Persian_mode_4",
+      "step_pattern": [
+        1,
+        2,
+        3,
+        1,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "Persian",
+        "heptatonic",
+        "mode_4",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Persian_mode_5",
+      "step_pattern": [
+        2,
+        3,
+        1,
+        1,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "Persian",
+        "heptatonic",
+        "mode_5",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Persian_mode_6",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        3,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "Persian",
+        "heptatonic",
+        "mode_6",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "Persian_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        3
+      ],
+      "tags": [
+        "Persian",
+        "heptatonic",
+        "mode_7",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "Major"
+      ],
+      "name": "Phrygian",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "DiatonicMajor",
+        "diatonic",
+        "heptatonic",
+        "mode_3"
+      ]
+    },
+    {
+      "aliases": [
+        "Aeolian_#7"
+      ],
+      "name": "PhrygianDominant",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "HarmonicMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_5"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_001_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_001",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_001_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_001",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_001_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_001",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_001_mode_4",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_001",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_001_mode_5",
+      "step_pattern": [
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_001",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_001_mode_6",
+      "step_pattern": [
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_001",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_001_mode_7",
+      "step_pattern": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_001",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_002_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_002",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_002_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_002",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_002_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        4,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_002",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_002_mode_4",
+      "step_pattern": [
+        1,
+        1,
+        4,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_002",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_002_mode_5",
+      "step_pattern": [
+        1,
+        4,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_002",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_002_mode_6",
+      "step_pattern": [
+        4,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_002",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_002_mode_7",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_002",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_003_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_003",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_003_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_003",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_003_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        2,
+        4,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_003",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_003_mode_4",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        4,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_003",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_003_mode_5",
+      "step_pattern": [
+        2,
+        2,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_003",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_003_mode_6",
+      "step_pattern": [
+        2,
+        4,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_003",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_003_mode_7",
+      "step_pattern": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_003",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_004_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_004",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_004_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_004",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_004_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_004",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_004_mode_4",
+      "step_pattern": [
+        1,
+        2,
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_004",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_004_mode_5",
+      "step_pattern": [
+        2,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_004",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_004_mode_6",
+      "step_pattern": [
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_004",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_004_mode_7",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_004",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_005_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        4,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_005",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_005_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_005",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_005_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        4,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_005",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_005_mode_4",
+      "step_pattern": [
+        1,
+        2,
+        4,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_005",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_005_mode_5",
+      "step_pattern": [
+        2,
+        4,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_005",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_005_mode_6",
+      "step_pattern": [
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_005",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_005_mode_7",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_005",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_006_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_006",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_006_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_006",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_006_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        1,
+        4,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_006",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_006_mode_4",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        4,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_006",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_006_mode_5",
+      "step_pattern": [
+        3,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_006",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_006_mode_6",
+      "step_pattern": [
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_006",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_006_mode_7",
+      "step_pattern": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_006",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_007_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        2,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_007",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_007_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_007",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_007_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        2,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_007",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_007_mode_4",
+      "step_pattern": [
+        1,
+        3,
+        2,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_007",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_007_mode_5",
+      "step_pattern": [
+        3,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_007",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_007_mode_6",
+      "step_pattern": [
+        2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_007",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_007_mode_7",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_007",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_008_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_008",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_008_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_008",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_008_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        3,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_008",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_008_mode_4",
+      "step_pattern": [
+        1,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_008",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_008_mode_5",
+      "step_pattern": [
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_008",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_008_mode_6",
+      "step_pattern": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_008",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_008_mode_7",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_008",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_009_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_009",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_009_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_009",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_009_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_009",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_009_mode_4",
+      "step_pattern": [
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_009",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_009_mode_5",
+      "step_pattern": [
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_009",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_009_mode_6",
+      "step_pattern": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_009",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_009_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_009",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_010_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_010",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_010_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_010",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_010_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        4,
+        1,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_010",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_010_mode_4",
+      "step_pattern": [
+        1,
+        4,
+        1,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_010",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_010_mode_5",
+      "step_pattern": [
+        4,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_010",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_010_mode_6",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_010",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_010_mode_7",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_010",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_011_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        2,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_011",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_011_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        4,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_011",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_011_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        4,
+        2,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_011",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_011_mode_4",
+      "step_pattern": [
+        1,
+        4,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_011",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_011_mode_5",
+      "step_pattern": [
+        4,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_011",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_011_mode_6",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_011",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_011_mode_7",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        4,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_011",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_012_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_012",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_012_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        4,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_012",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_012_mode_3",
+      "step_pattern": [
+        1,
+        1,
+        4,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_012",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_012_mode_4",
+      "step_pattern": [
+        1,
+        4,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_012",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_012_mode_5",
+      "step_pattern": [
+        4,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_012",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_012_mode_6",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_012",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_012_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_012",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_013_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_013",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_013_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_013",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_013_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        2,
+        4,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_013",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_013_mode_4",
+      "step_pattern": [
+        2,
+        1,
+        2,
+        4,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_013",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_013_mode_5",
+      "step_pattern": [
+        1,
+        2,
+        4,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_013",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_013_mode_6",
+      "step_pattern": [
+        2,
+        4,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_013",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_013_mode_7",
+      "step_pattern": [
+        4,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_013",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_014_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        3,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_014",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_014_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        1,
+        3,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_014",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_014_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        3,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_014",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_014_mode_4",
+      "step_pattern": [
+        2,
+        1,
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_014",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_014_mode_5",
+      "step_pattern": [
+        1,
+        3,
+        3,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_014",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_014_mode_6",
+      "step_pattern": [
+        3,
+        3,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_014",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_014_mode_7",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        2,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_014",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_015_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        4,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_015",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_015_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        1,
+        4,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_015",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_015_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        4,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_015",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_015_mode_4",
+      "step_pattern": [
+        2,
+        1,
+        4,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_015",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_015_mode_5",
+      "step_pattern": [
+        1,
+        4,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_015",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_015_mode_6",
+      "step_pattern": [
+        4,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_015",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_015_mode_7",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_015",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_016_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_016",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_016_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_016",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_016_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        1,
+        4,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_016",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_016_mode_4",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        4,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_016",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_016_mode_5",
+      "step_pattern": [
+        2,
+        1,
+        4,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_016",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_016_mode_6",
+      "step_pattern": [
+        1,
+        4,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_016",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_016_mode_7",
+      "step_pattern": [
+        4,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_016",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_017_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_017",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_017_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_017",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_017_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_017",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_017_mode_4",
+      "step_pattern": [
+        2,
+        2,
+        2,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_017",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_017_mode_5",
+      "step_pattern": [
+        2,
+        2,
+        3,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_017",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_017_mode_6",
+      "step_pattern": [
+        2,
+        3,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_017",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_017_mode_7",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_017",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_018_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_018",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_018_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_018",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_018_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        3,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_018",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_018_mode_4",
+      "step_pattern": [
+        2,
+        2,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_018",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_018_mode_5",
+      "step_pattern": [
+        2,
+        3,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_018",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_018_mode_6",
+      "step_pattern": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_018",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_018_mode_7",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_018",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_019_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_019",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_019_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        2,
+        4,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_019",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_019_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        4,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_019",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_019_mode_4",
+      "step_pattern": [
+        2,
+        2,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_019",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_019_mode_5",
+      "step_pattern": [
+        2,
+        4,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_019",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_019_mode_6",
+      "step_pattern": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_019",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_019_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_019",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_020_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_020",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_020_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        3,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_020",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_020_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        3,
+        1,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_020",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_020_mode_4",
+      "step_pattern": [
+        2,
+        3,
+        1,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_020",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_020_mode_5",
+      "step_pattern": [
+        3,
+        1,
+        3,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_020",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_020_mode_6",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_020",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_020_mode_7",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        2,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_020",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_021_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        2,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_021",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_021_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        3,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_021",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_021_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_021",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_021_mode_4",
+      "step_pattern": [
+        2,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_021",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_021_mode_5",
+      "step_pattern": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_021",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_021_mode_6",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_021",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_021_mode_7",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        3,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_021",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_022_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_022",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_022_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_022",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_022_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_022",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_022_mode_4",
+      "step_pattern": [
+        2,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_022",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_022_mode_5",
+      "step_pattern": [
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_022",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_022_mode_6",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_022",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_022_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_022",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_023_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_023",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_023_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        4,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_023",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_023_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        4,
+        1,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_023",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_023_mode_4",
+      "step_pattern": [
+        2,
+        4,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_023",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_023_mode_5",
+      "step_pattern": [
+        4,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_023",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_023_mode_6",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_023",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_023_mode_7",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_023",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_024_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_024",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_024_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        2,
+        4,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_024",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_024_mode_3",
+      "step_pattern": [
+        1,
+        2,
+        4,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_024",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_024_mode_4",
+      "step_pattern": [
+        2,
+        4,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_024",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_024_mode_5",
+      "step_pattern": [
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_024",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_024_mode_6",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_024",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_024_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        4,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_024",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_025_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_025",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_025_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_025",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_025_mode_3",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        1,
+        4,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_025",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_025_mode_4",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_025",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_025_mode_5",
+      "step_pattern": [
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_025",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_025_mode_6",
+      "step_pattern": [
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_025",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_025_mode_7",
+      "step_pattern": [
+        4,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_025",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_026_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        2,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_026",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_026_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        1,
+        2,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_026",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_026_mode_3",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        2,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_026",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_026_mode_4",
+      "step_pattern": [
+        3,
+        1,
+        2,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_026",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_026_mode_5",
+      "step_pattern": [
+        1,
+        2,
+        3,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_026",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_026_mode_6",
+      "step_pattern": [
+        2,
+        3,
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_026",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_026_mode_7",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        3,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_026",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_027_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        3,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_027",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_027_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        1,
+        3,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_027",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_027_mode_3",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        3,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_027",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_027_mode_4",
+      "step_pattern": [
+        3,
+        1,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_027",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_027_mode_5",
+      "step_pattern": [
+        1,
+        3,
+        2,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_027",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_027_mode_6",
+      "step_pattern": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_027",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_027_mode_7",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        3,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_027",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_028_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_028",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_028_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        1,
+        4,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_028",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_028_mode_3",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        4,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_028",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_028_mode_4",
+      "step_pattern": [
+        3,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_028",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_028_mode_5",
+      "step_pattern": [
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_028",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_028_mode_6",
+      "step_pattern": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_028",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_028_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_028",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_029_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_029",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_029_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        2,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_029",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_029_mode_3",
+      "step_pattern": [
+        1,
+        3,
+        2,
+        1,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_029",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_029_mode_4",
+      "step_pattern": [
+        3,
+        2,
+        1,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_029",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_029_mode_5",
+      "step_pattern": [
+        2,
+        1,
+        3,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_029",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_029_mode_6",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_029",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_029_mode_7",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        3,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_029",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_030_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        2,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_030",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_030_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        2,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_030",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_030_mode_3",
+      "step_pattern": [
+        1,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_030",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_030_mode_4",
+      "step_pattern": [
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_030",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_030_mode_5",
+      "step_pattern": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_030",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_030_mode_6",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_030",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_030_mode_7",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        3,
+        2,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_030",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_031_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_031",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_031_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        2,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_031",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_031_mode_3",
+      "step_pattern": [
+        1,
+        3,
+        2,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_031",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_031_mode_4",
+      "step_pattern": [
+        3,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_031",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_031_mode_5",
+      "step_pattern": [
+        2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_031",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_031_mode_6",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_031",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_031_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        2,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_031",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_032_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_032",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_032_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        3,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_032",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_032_mode_3",
+      "step_pattern": [
+        1,
+        3,
+        3,
+        1,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_032",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_032_mode_4",
+      "step_pattern": [
+        3,
+        3,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_032",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_032_mode_5",
+      "step_pattern": [
+        3,
+        1,
+        2,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_032",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_032_mode_6",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_032",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_032_mode_7",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        3,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_032",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_033_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_033",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_033_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        3,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_033",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_033_mode_3",
+      "step_pattern": [
+        1,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_033",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_033_mode_4",
+      "step_pattern": [
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_033",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_033_mode_5",
+      "step_pattern": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_033",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_033_mode_6",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_033",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_033_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_033",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_034_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_034",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_034_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_034",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_034_mode_3",
+      "step_pattern": [
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_034",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_034_mode_4",
+      "step_pattern": [
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_034",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_034_mode_5",
+      "step_pattern": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_034",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_034_mode_6",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_034",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_034_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_034",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_035_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_035",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_035_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        4,
+        1,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_035",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_035_mode_3",
+      "step_pattern": [
+        1,
+        4,
+        1,
+        1,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_035",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_035_mode_4",
+      "step_pattern": [
+        4,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_035",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_035_mode_5",
+      "step_pattern": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_035",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_035_mode_6",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_035",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_035_mode_7",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_035",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_036_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_036",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_036_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        4,
+        1,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_036",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_036_mode_3",
+      "step_pattern": [
+        1,
+        4,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_036",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_036_mode_4",
+      "step_pattern": [
+        4,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_036",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_036_mode_5",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_036",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_036_mode_6",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_036",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_036_mode_7",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        4,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_036",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_037_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        4,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_037",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_037_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        4,
+        1,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_037",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_037_mode_3",
+      "step_pattern": [
+        1,
+        4,
+        1,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_037",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_037_mode_4",
+      "step_pattern": [
+        4,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_037",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_037_mode_5",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_037",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_037_mode_6",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_037",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_037_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_037",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_038_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        4,
+        2,
+        1,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_038",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_038_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        4,
+        2,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_038",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_038_mode_3",
+      "step_pattern": [
+        1,
+        4,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_038",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_038_mode_4",
+      "step_pattern": [
+        4,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_038",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_038_mode_5",
+      "step_pattern": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_038",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_038_mode_6",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        4,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_038",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_038_mode_7",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        4,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_038",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_039_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        4,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_039",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_039_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        4,
+        2,
+        2,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_039",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_039_mode_3",
+      "step_pattern": [
+        1,
+        4,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_039",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_039_mode_4",
+      "step_pattern": [
+        4,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_039",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_039_mode_5",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_039",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_039_mode_6",
+      "step_pattern": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        4,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_039",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_039_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        2,
+        2
+      ],
+      "tags": [
+        "SyntheticHeptatonic_039",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_040_mode_1",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        4,
+        3,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_040",
+        "heptatonic",
+        "mode_1",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_040_mode_2",
+      "step_pattern": [
+        1,
+        1,
+        4,
+        3,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_040",
+        "heptatonic",
+        "mode_2",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_040_mode_3",
+      "step_pattern": [
+        1,
+        4,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_040",
+        "heptatonic",
+        "mode_3",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_040_mode_4",
+      "step_pattern": [
+        4,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_040",
+        "heptatonic",
+        "mode_4",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_040_mode_5",
+      "step_pattern": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "tags": [
+        "SyntheticHeptatonic_040",
+        "heptatonic",
+        "mode_5",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_040_mode_6",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        3
+      ],
+      "tags": [
+        "SyntheticHeptatonic_040",
+        "heptatonic",
+        "mode_6",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "SyntheticHeptatonic_040_mode_7",
+      "step_pattern": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        3,
+        1
+      ],
+      "tags": [
+        "SyntheticHeptatonic_040",
+        "heptatonic",
+        "mode_7",
+        "synthetic"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "UkrainianDorian_mode_1",
+      "step_pattern": [
+        2,
+        1,
+        3,
+        1,
+        2,
+        1,
+        2
+      ],
+      "tags": [
+        "UkrainianDorian",
+        "heptatonic",
+        "mode_1",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "UkrainianDorian_mode_2",
+      "step_pattern": [
+        1,
+        3,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "UkrainianDorian",
+        "heptatonic",
+        "mode_2",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "UkrainianDorian_mode_3",
+      "step_pattern": [
+        3,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "tags": [
+        "UkrainianDorian",
+        "heptatonic",
+        "mode_3",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "UkrainianDorian_mode_4",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        3
+      ],
+      "tags": [
+        "UkrainianDorian",
+        "heptatonic",
+        "mode_4",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "UkrainianDorian_mode_5",
+      "step_pattern": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "tags": [
+        "UkrainianDorian",
+        "heptatonic",
+        "mode_5",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "UkrainianDorian_mode_6",
+      "step_pattern": [
+        1,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2
+      ],
+      "tags": [
+        "UkrainianDorian",
+        "heptatonic",
+        "mode_6",
+        "world"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "UkrainianDorian_mode_7",
+      "step_pattern": [
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        1
+      ],
+      "tags": [
+        "UkrainianDorian",
+        "heptatonic",
+        "mode_7",
+        "world"
+      ]
+    },
+    {
+      "aliases": [
+        "Aeolian_#7"
+      ],
+      "name": "UltraLocrian",
+      "step_pattern": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        3
+      ],
+      "tags": [
+        "HarmonicMinor",
+        "heptatonic",
+        "minor_family",
+        "mode_7"
+      ]
+    },
+    {
+      "aliases": [],
+      "name": "WholeTone_mode_1",
+      "step_pattern": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "tags": [
+        "WholeTone",
+        "hexatonic",
+        "mode_1",
+        "symmetric"
+      ]
+    }
+  ]
+}
